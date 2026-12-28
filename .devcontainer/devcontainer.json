@@ -20,16 +20,16 @@
                 "experimental-features = nix-command flakes",
                 "trusted-users = root vscode"
             ],
+            "flakeUri": "github:NixOS/nixpkgs/5845f98838c97f955775009bea141c8e442b692c#devenv",
             "packages": [
                 "cachix",
-                "direnv",
-                "devenv"
+                "direnv"
             ],
             "useAttributePath": true,
             "version": "latest"
         }
     },
-    "image": "mcr.microsoft.com/devcontainers/base:trixie",
+    "image": "mcr.microsoft.com/devcontainers/base:bookworm",
     "mounts": [
         {
             "source": "${localWorkspaceFolder}/.devcontainer/.devenv",
