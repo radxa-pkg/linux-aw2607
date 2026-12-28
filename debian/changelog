@@ -1,3 +1,13 @@
+linux-aw2607 (6.6.98-3) unstable; urgency=medium
+
+  [ Wang Yongsen ]
+  * debian: allow standard PSCI CPUIdle on A527
+
+  [ github-actions[bot] ]
+  * chore: update submodules
+
+ -- "Radxa Computer (Shenzhen) Co., Ltd." <dev@radxa.com>  Mon, 28 Dec 2026 09:32:26 +0000
+
 linux-aw2607 (6.6.98-2) unstable; urgency=medium
 
   [ ZHANG Yuntian ]
